@@ -1,10 +1,6 @@
-.btn-outline-success {
-  color: chocolate;
-  border: 1px solid chocolate;
-}
-.btn-outline-success:hover {
-  background-color: chocolate;
-  border-color: chocolate;
+.des {
+    font-size: 11px;
+    color: #696969;
 }
 .first-line {
   border-bottom: 1px solid #392d23;
